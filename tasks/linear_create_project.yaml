@@ -1,0 +1,5 @@
+app: linear
+task: "Create a project"
+hints:
+  - "Look for Create or New"
+  - "Modal may appear"

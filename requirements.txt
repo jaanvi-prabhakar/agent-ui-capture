@@ -1,0 +1,9 @@
+playwright
+pydantic>=2.0
+tenacity
+rich
+rapidfuzz
+python-dotenv
+typer==0.12.*
+numpy
+Pillow

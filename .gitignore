@@ -1,0 +1,7 @@
+.venv
+__pycache__/
+*.pyc
+.env
+dataset/**/*.dom.html
+dataset/**/*.a11y.json
+.playwright/
